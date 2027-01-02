@@ -4,57 +4,109 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anca Florea | Psihoterapeut în București</title>
-<meta name="description" content="Anca Florea, psihoterapeut în București. Psihoterapie cognitiv-comportamentală și hipnoterapie, online sau fizic.">
+<meta name="description" content="Anca Florea, psihoterapeut, coach și consultant în București.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Literata:opsz,wght@7..72,400;7..72,500&display=swap">
 <style>
-:root{--paper:#fcf9f5;--mist:#f2e8dc;--ink:#1f2845;--soft:#595d70;--iris:#8a582c;--line:#e3d5c3}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:5rem}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 1.075rem/1.65 Figtree,system-ui,sans-serif}
-h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:400;line-height:1.15;margin:0 0 1rem}
-h1{font-size:clamp(3rem,8vw,5.5rem);letter-spacing:-.02em}h2{font-size:clamp(1.8rem,4vw,2.6rem)}h3{font-size:1.45rem}
-p{margin:0 0 1rem;max-width:36rem}a{color:var(--iris)}a:focus-visible{outline:3px solid var(--iris);outline-offset:3px}
-.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}section{padding:5rem 0}
-.todo{background:#fff1b8;color:#4a3b00;padding:0 .25em;border-radius:3px}
-.btn{display:inline-block;background:var(--iris);color:#fff;text-decoration:none;padding:.85rem 1.6rem;border-radius:99px;font-weight:600}
-@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+:root{--paper:#f9f6ef;--sand:#efe7da;--ink:#33291f;--soft:#6b5c4c;--accent:#7d5a3c;--line:#ddd0bd}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:7rem}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.075rem/1.7 Figtree,system-ui,sans-serif;overflow-wrap:break-word}
+h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:400;line-height:1.2;margin:0 0 1.2rem}
+h1{font-size:clamp(3rem,8vw,5rem)}h2{font-size:clamp(1.9rem,4vw,2.6rem)}h3{font-size:1.45rem;margin-top:2.5rem}
+p{margin:0 0 1.1rem}a{color:var(--accent)}a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+img{max-width:100%;height:auto;display:block}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.5rem}.text{max-width:46rem}section{padding:4.5rem 0}
+section:nth-of-type(odd){background:var(--sand)}
+header{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:2}
+nav.wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.3rem 1.5rem;padding-top:.9rem;padding-bottom:.9rem}
+nav a{color:var(--ink);text-decoration:none}nav b{font:500 1.2rem Literata,serif}nav span{display:flex;flex-wrap:wrap;gap:.2rem 1.4rem}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:3rem;align-items:center;padding-top:3.5rem;padding-bottom:3.5rem}
+.role{color:var(--soft);font-size:1.25rem}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:.85rem 1.8rem;border-radius:99px;font-weight:600;margin-top:.6rem}
+.hero img{border-radius:50% 50% 1rem 1rem/45% 45% 1rem 1rem;width:100%}
+.art{width:100%;border-radius:.8rem;margin:2rem 0;border:1px solid var(--line)}
+.photo{border-radius:1rem;width:100%;max-width:24rem;margin:2rem auto}
+#articole p{padding-bottom:1rem;border-bottom:1px solid var(--line)}#articole p a{font:500 1.15rem/1.4 Literata,serif}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--soft);font-size:.95rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr}html{scroll-padding-top:9rem}header{position:static}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<style>
-header{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:2}
-nav.wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1.5rem;padding-top:1rem;padding-bottom:1rem}
-nav a{color:var(--ink);text-decoration:none}nav b{font:500 1.2rem Literata,serif}
-nav span{display:flex;flex-wrap:wrap;gap:1.4rem}
-.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:3rem;align-items:center;padding-top:4rem;padding-bottom:4rem}
-.hero .role{color:var(--soft);font-size:1.2rem}.lead{font:400 1.55rem/1.4 Literata,serif;margin:2rem 0}
-.photo{aspect-ratio:4/5;background:var(--mist);border-radius:50% 50% 1rem 1rem/40% 40% 1rem 1rem;display:block;width:100%;height:auto;object-fit:cover}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.photo{max-width:24rem;width:100%;margin:auto}}
-</style>
-<header><nav class="wrap"><a href="#acasa"><b>Anca Florea</b></a><span><a href="#despre">Despre mine</a><a href="#terapie">Terapie</a><a href="#sedinte">Ședințe și preț</a><a href="#contact">Contact</a></span></nav></header>
+<header><nav class="wrap"><a href="#acasa"><b>Anca Florea</b></a><span><a href="#despre">Despre mine</a><a href="#psihoterapie">Despre psihoterapie</a><a href="#cum-lucrez">Cum lucrez</a><a href="#articole">Articolele mele</a><a href="#contact">Contact</a></span></nav></header>
 <main>
-<div class="wrap hero" id="acasa">
-<div><h1>Anca Florea</h1><p class="role">Psihoterapeut, terapie cognitiv-comportamentală și hipnoterapie</p>
-<p class="lead">Un loc liniștit în care să înțelegi ce ți se întâmplă și să schimbi ceva, în ritmul tău.</p>
-<a class="btn" href="#contact">Programează o ședință</a></div>
-<img class="photo" src="anca.jpg" width="960" height="1200" alt="Anca Florea, psihoterapeut">
-</div>
-<style>#despre{background:var(--mist)}</style>
-<section id="despre"><div class="wrap"><h2>Despre mine</h2>
-<p>Sunt psihoterapeută specializată în psihoterapie cognitiv-comportamentală, cu formări în Analiză Tranzacțională și Terapia Schemelor.</p>
-<p>Practica mea în domeniul psihoterapiei se suprapune peste cea de coach acreditat la nivel internațional și consultant cu peste 20 de ani de experiență în resurse umane, leadership și dezvoltare organizațională.</p>
-<p>Experiența mea aduce împreună rigoarea businessului și înțelegerea profundă a mecanismelor psihologice care influențează deciziile, relațiile și capacitatea liderilor și a echipelor de a obține performanță pe termen lung.</p></div></section>
-<style>.two{display:grid;grid-template-columns:1fr 1fr;gap:3rem}.two>div{border-top:2px solid var(--iris);padding-top:1.5rem}@media(max-width:760px){.two{grid-template-columns:1fr}}</style>
-<section id="terapie"><div class="wrap"><h2>Cum lucrăm</h2>
-<div class="two"><div><h3>Terapie cognitiv-comportamentală</h3><p>Ne uităm la legătura dintre gânduri, emoții și comportamente. Identificăm tiparele care te țin pe loc și exersăm moduri noi de a răspunde, în ședințe și între ele.</p></div>
-<div><h3>Hipnoterapie</h3><p>Folosim o stare de atenție concentrată și relaxare pentru a lucra cu imagini, emoții și obiceiuri. Rămâi conștient și poți opri oricând.</p></div></div></div></section>
-<style>#sedinte{background:#232e52;color:#fff}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin:2rem 0}.facts b{display:block;font:400 2.6rem/1.2 Literata,serif}.facts span{color:#e6cdb0}@media(max-width:640px){.facts{grid-template-columns:1fr}}</style>
-<section id="sedinte"><div class="wrap"><h2>Ședințe și preț</h2>
-<div class="facts"><div><b>50 min</b><span>durata unei ședințe</span></div><div><b>350 lei</b><span>prețul unei ședințe</span></div><div><b>2 variante</b><span>online sau fizic</span></div></div></div></section>
-<section id="contact"><div class="wrap"><h2>Contact</h2>
-<p>Scrie-mi pentru mai multe detalii sau ca să programăm o ședință.</p>
-<p>E-mail: <a href="mailto:contact@ancaflorea.ro">contact@ancaflorea.ro</a><br>București</p></div></section>
+<div class="wrap hero" id="acasa"><div><h1>Anca Florea</h1><p class="role">Psihoterapeut, coach, consultant</p>
+<p>Bine ai venit, așa cum ești. Cu bune, cu mai puțin bune, cu întrebări, cu îndoieli, cu ce ți-e greu să spui.</p><p>Fiecare dintre noi are nevoie, din când în când, de un om care să-l asculte și să-i fie sprijin. Pentru tine, pot fi eu acel om.</p><p>Dacă vrei să-ți fie mai bine și nu știi de unde să începi, hai să vorbim.</p>
+<a class="btn" href="#contact">Contact</a></div>
+<img class="" src="anca-sus.jpg" width="622" height="583" alt="Anca Florea zâmbind"></div>
+<section id="despre"><div class="wrap text"><h2>Despre mine</h2>
+<p>Sunt psihoterapeut specializat în psihoterapie cognitiv-comportamentală, cu formări în Analiză Tranzacțională și Terapia Schemelor.</p>
+<p>Practica mea în domeniul psihoterapiei se suprapune cu cea de coach acreditat la nivel european și internațional și cu cea de consultant cu peste 20 de ani de experiență în resurse umane, leadership și dezvoltare organizațională.</p>
+<p>Lucrez cu oamenii de la începutul carierei mele profesionale. Am început să muncesc într-o companie multinațională imediat după terminarea studiilor, am absolvit ASE, cu specializare în Managementul Resurselor Umane. Am făcut recrutare, training, proiecte în domeniul resurselor umane pentru câțiva ani. Am fost începător, expert, am condus un departament de HR - am lucrat în firme din telecomunicații și IT. Am trecut apoi în consultanță, unde am contribuit la formarea și dezvoltarea altor leaderi, la creșterea altor organizații, prin training, consultanță, contribuind la consolidarea unor culturi organizaționale sănătoase.</p>
+<p>Lucrând cu manageri cu diverse specializări și niveluri de experiență din diverse organizații, am ajuns cumva firesc la formarea mea ca psihoterapeut și coach. M-am întors la școală, am trecut prin facultate, master, formare în psihoterapie. Asta pentru că am realizat că de multe ori creșterea competențelor noastre profesionale presupune nu doar mai multe cunoștințe sau abilități mai speciale ci și depășirea unor bariere interne, care nu se poate întâmpla doar prin training sau consultanță.</p>
+<p>În prezent experiența mea aduce împreună rigoarea și exigența businessului cu înțelegerea mecanismelor psihologice care influențează deciziile, relațiile și capacitatea liderilor și a echipelor de a obține performanță pe termen lung. Sunt consultant și coach, lucrând pentru una dintre cele mai umaniste organizații din domeniul serviciilor profesionale, TREND Consult, și sunt în același timp psihoterapeut, lucrând în principal cu clienți care au nevoie de sprijin în dezvoltarea lor personală ca oameni, ca profesioniști, leaderi, părinți, parteneri de viață, prieteni sau alte roluri unde își doresc evoluție.</p>
+</div></section>
+<section id="psihoterapie"><div class="wrap text"><h2>Despre psihoterapie</h2>
+<img class="art" src="terapie.jpg" width="1400" height="788" alt="Desen cu doi oameni care stau de vorbă în fotolii">
+<p>Dacă ai ajuns aici, poate că ceva te preocupă de o vreme. Poate nici nu știi exact ce e, simți doar că ți-ar prinde bine să vorbești cu cineva. Sau poate că ești aici doar din curiozitate. Poate eziți să începi și tu un proces de psihoterapie, pentru că ai auzit lucruri amestecate despre ce presupune asta - de la părinți, rude, cunoscuți sau colegi.</p>
+<p>Ca să poți decide dacă te bagi sau nu în treaba asta care pare complicată, hai să o luăm cu începutul și să-ți povestesc cum văd eu lucrurile în domeniul ăsta; domeniu pe care îl iubesc, desigur, așa că o să mă străduiesc să fiu cât pot de obiectivă.</p>
+<p>Psihoterapia este, înainte de toate, o conversație de la om la om într-un spațiu în care să simți că poți fi tu însuți, în care nu trebuie să te prefaci că ești bine și poți împărtăși cu ce ți-e greu. Prin urmare e important să-ți alegi și omul, nu doar profesionistul cu care te simți în siguranță să vorbești despre orice ai nevoie să vorbești. Dacă acel om voi fi eu, ne vom întâlni regulat și vom vorbi despre ce trăiești sau despre ce ai trăit; vom încerca să înțelegem împreună ce ți se întâmplă, de unde vine, vom vorbi despre ce ai vrea să fie altfel și despre ce poți face în continuare în viața ta.</p>
+<p>La început, ne vom cunoaște. Îmi povestești ce te aduce la terapie, atât cât vrei și poți să spui. Și tu și eu punem întrebări, tu vezi dacă te simți în largul tău cu mine, eu văd dacă te pot ajuta. Dacă amândoi ne vedem lucrând împreună, stabilim ce avem de făcut. Vorbim despre ce ți-ai dori să se schimbe și despre cum vom proceda: cât de des ne vedem și la ce te poți aștepta mai departe.</p>
+<p>Pe parcurs, explorăm, ne uităm la ce gândești și ce simți, la ce se repetă în viața ta și la ce ai putea să faci altfel. Unele ședințe aduc ușurare, altele sunt mai grele, dar acesta e procesul, un proces care uneori e mai scurt, alteori mai lung, depinde de obiectivele pe care ți le propui și de unde plecăm.</p>
+<p>La un moment dat, ne uităm la drumul parcurs și la ce iei cu tine mai departe, poate un timp ne vedem mai rar și apoi ne luăm rămas-bun. Vei ști deja că te poți întoarce oricând când vei avea nevoie să reluăm discuțiile.</p>
+<p>Ce-aș mai vrea să-ți spun e că la terapie nu primești sfaturi, rețete de viață și nu îți spune nimeni ce să faci. Nu trebuie să fie „ceva în neregulă” cu tine ca să începi un proces de psihoterapie și nu trebuie să vorbești despre ce nu ești gata să vorbești.</p>
+<p>Primești, în schimb, timp doar pentru tine, atenție, ascultare și întrebări pe care poate nu ți le-ai pus până acum. Eu vin cu pregătirea și experiența mea, tu vii cu povestea ta. Chiar dacă dezvoltarea ta nu se întâmplă peste noapte și nici ușor sau în linie dreaptă, nu e o călătorie pe care o vei face de unul singur sau de una singură.</p>
+</div></section>
+<section id="cum-lucrez"><div class="wrap text"><h2>Cum lucrez</h2>
+<p>Poate ai auzit de psihoterapie cognitiv-comportamentală sau de hipnoterapie și te-ai întrebat ce înseamnă, de fapt. Îți povestesc pe scurt mai departe:</p>
+<h3>Psihoterapia cognitiv-comportamentală</h3>
+<p>Psihoterapia cognitiv-comportamentală pornește de la o idee simplă: felul în care gândim influențează ceea ce simțim și ce facem. Să-ți dau un exemplu: să presupunem că un prieten nu îți răspunde la un mesaj pentru câteva ore. Dacă îți spui „sigur l-am supărat cu ceva”, e posibil să te neliniștești, să începi să-ți faci procese de conștiință și poate începi chiar să-l eviți. Dacă îți spui „probabil e ocupat”, îți vezi mai departe de treaba ta în liniște și pace. Situația e aceeași, dar o trăiești diferit.</p>
+<p>Multe dintre gândurile acestea vin automat și atât de repede, încât nici nu băgăm de seamă. În terapie le încetinim ritmul și ne uităm la ele împreună: Cât sunt de adevărate? Te ajută? Cum ai putea privi altfel lucrurile? Nu ne vom propune să gândești pozitiv indiferent ce ți se întâmplă, ci să vezi lucrurile mai clar și mai constructiv. Apoi poți face și schimbări mici, concrete, în viața ta de zi cu zi. E posibil ca uneori să îți propun câte un exercițiu între ședințe, ca să iei cu tine ce discutăm în cabinet, să descoperi lucruri noi despre tine sau să consolidezi acele comportamente care îți fac bine.</p>
+<img class="art" src="cbt.jpg" width="1379" height="775" alt="Psihoterapie cognitiv-comportamentală">
+<h3>Hipnoterapia</h3>
+<p>Despre hipnoterapie apar cele mai multe întrebări, de obicei din cauza filmelor și a spectacolelor. Așa că încep cu ce nu este: nu dormi, nu îți pierzi controlul și nu te pot face să spui sau să faci ceva ce nu vrei.</p>
+<p>Hipnoza este o stare de relaxare care seamănă cu momentele în care ești atât de prins de o carte, încât nu te mai preocupă ce e în jur. Auzi vocea mea cum te ghidează prin exercițiu, dar tu rămâi conștient de ce se întâmplă și te poți opri oricând. În starea aceasta, unora le e mai ușor să se liniștească, să-și folosească imaginația și să privească altfel o situație care îi apasă.</p>
+<p>E adevărat că hipnoza nu e o baghetă magică cu care vom rezolva orice fel de probleme și nici nu ni se potrivește tuturor la fel. O folosesc ca parte din terapie, doar dacă are sens pentru tine și doar cu acordul tău.</p>
+<img class="art" src="hipnoterapie.jpg" width="1379" height="775" alt="Hipnoterapie">
+<p>M-am format și în alte două abordări, care îmi îmbogățesc felul de a lucra:</p>
+<p><strong>Analiza tranzacțională</strong> ne ajută să înțelegem cum comunicăm și de ce, în unele relații, ajungem în mod repetitiv, în același rol. Ți s-a întâmplat să vorbești cu cineva drag și să te simți brusc ca un copil certat? Sau să te auzi spunând exact vorbele mamei ori ale tatălui tău? Analiza tranzacțională spune că în fiecare dintre noi există mai multe stări ale eului: un Părinte, un Adult și un Copil. Când înțelegem care dintre ei vorbește, începem să vedem altfel și relațiile. Ne putem uita și la „scenariul de viață”, povestea despre tine pe care ai început să o scrii în copilărie și care îți influențează modul în care interacționezi cu lumea; ideea e că ai puterea de a schimba această poveste dacă dorești.</p>
+<img class="art" src="analiza.jpg" width="1379" height="775" alt="Analiză tranzacțională">
+<p><strong>Schema Therapy</strong>, sau terapia centrată pe scheme, se uită la tiparele formate devreme în viață, precum „nu sunt destul de bun” sau „oamenii sunt răi" și la cum le putem slăbi puterea astăzi. Uneori deși suntem în siguranță și avem în jur oameni care ne iubesc, totuși simțim altceva. Terapia schemelor, dezvoltată de psihologul Jeffrey Young, caută rădăcina acestor trăiri: acele tipare formate devreme, când nevoi firești, precum siguranța, afecțiunea sau libertatea de a fi tu, nu au fost acoperite. Le descoperim împreună, nu doar vorbind, ci și prin exerciții de imaginație sau jocuri de rol, urmărind să consolidăm acea parte matură și blândă din tine care știe să aibă grijă de tine.</p>
+<img class="art" src="scheme.jpg" width="1379" height="775" alt="Schema Therapy">
+<p><strong>E treaba mea să aleg ce metodă ți se potrivește,</strong> pornind de la tine și nevoile tale, nu de la o școală anume de terapie prin care am trecut eu. Îți voi explica ce îți propun și de ce, iar tu poți oricând să întrebi, să spui „asta nu e pentru mine” sau să ceri să mergem mai încet.</p>
+</div></section>
+<section id="articole"><div class="wrap text"><h2>Articolele mele</h2>
+<img class="photo" src="anca-articole.jpg" width="636" height="716" alt="Anca Florea râzând">
+<h3>Despre emoții și relații</h3>
+<p><a href="https://www.paginadepsihologie.ro/gaslighting-cum-ajungi-sa-te-indoiesti-de-ceea-ce-vezi-auzi-si-simti/">Gaslighting: cum ajungi să te îndoiești de ceea ce vezi, auzi și simți</a> (22 noiembrie 2026), despre mecanismul manipulării emoționale care erodează încrederea în propria percepție.</p>
+<p><a href="https://www.paginadepsihologie.ro/ar-trebui-sa-si-dea-seama-ce-facem-cu-nevoile-pe-care-nu-le-spunem/">„Ar trebui să-și dea seama…” Ce facem cu nevoile pe care nu le spunem</a> (8 octombrie 2026), despre așteptările nerostite în relații și dificultatea de a formula direct propriile nevoi.</p>
+<p><a href="https://www.paginadepsihologie.ro/iluzia-transparentei-de-ce-credem-ca-ceilalti-ne-vad-emotiile/">Iluzia transparenței: de ce credem că ceilalți ne văd emoțiile</a> (18 septembrie 2026), despre tendința de a supraestima măsura în care stările noastre interne sunt vizibile pentru cei din jur.</p>
+<p><a href="https://www.paginadepsihologie.ro/ce-simti-despre-emotiile-pe-care-nu-le-putem-numi/">Ce simți? Despre emoțiile pe care nu le putem numi</a> (29 august 2026), despre dificultatea identificării și verbalizării emoțiilor, inclusiv în contexte profesionale.</p>
+<p><a href="https://www.paginadepsihologie.ro/vrei-sa-ajuti-incepe-prin-a-nu-invalida-emotiile/">Vrei să ajuți? Începe prin a nu invalida emoțiile</a> (4 august 2026), despre impactul invalidării emoționale atunci când încercăm să oferim sprijin cuiva.</p>
+<p><a href="https://www.paginadepsihologie.ro/de-ce-nu-dispare-durerea-doar-pentru-ca-ai-tacut/">De ce nu dispare durerea doar pentru că ai tăcut</a> (29 iulie 2026), despre efectele reprimării emoțiilor și ale evitării conflictelor sau discuțiilor dificile.</p>
+<p><a href="https://www.paginadepsihologie.ro/intre-weekend-si-munca-ce-se-intampla-duminica-seara-in-mintea-noastra/">Între weekend și muncă: ce se întâmplă duminica seara în mintea noastră</a> (29 mai 2026), despre anxietatea anticipatorie și tranziția mentală de la finalul weekendului spre săptămâna de lucru.</p>
+<p><a href="https://www.linkedin.com/pulse/r%C3%A2zi-tu-harap-alb-anca-florea-s1tqf/">Râzi tu, râzi, Harap Alb…</a> (15 noiembrie 2024), despre lucrurile cărora nu li se spune pe nume, deși uneori dor sau consumă oamenii pe dinăuntru.</p>
+<p><a href="https://www.linkedin.com/pulse/glasul-t%C4%83cerii-anca-florea-nmt5f/">Glasul tăcerii</a> (27 octombrie 2023), despre ce ar spune tăcerea, dacă ar avea glas.</p>
+<p><a href="https://www.revistacariere.ro/noutati/anca-florea-nevoia-de-reinventare-punct-si-de-la-capat-ii">Nevoia de reinventare. Punct și de la capăt</a> (18 octombrie 2019), despre momentele de cotitură din viață și curajul de a alege un drum nou.</p>
+<h3>Despre oameni și organizații</h3>
+<p><a href="https://trendconsult.eu/the-view-from-the-top/">The View from the Top</a> (31 august 2026), despre iluzia liderilor că de sus se vede cel mai bine și despre veștile proaste care nu mai ajung până la ei.</p>
+<p><a href="https://trendconsult.eu/rezilienta-echipei/">Reziliența echipei</a> (20 aprilie 2026), despre motivele pentru care nu e de ajuns să fim rezilienți fiecare pe cont propriu.</p>
+<p><a href="https://trendconsult.eu/de-ce-ul-bun-si-de-ce-ul-rau/">DE CE-ul bun și DE CE-ul rău</a> (5 aprilie 2026), despre diferența dintre întrebarea care caută cauze și cea care caută vinovați.</p>
+<p><a href="https://www.linkedin.com/pulse/liderul-conflictul-%C8%99i-siguran%C8%9Ba-psihologic%C4%83-anca-florea-qbstf/">Liderul, conflictul și siguranța psihologică</a> (26 martie 2026), despre rolul liderului atunci când apar conflicte și despre legătura lor cu siguranța psihologică din echipă.</p>
+<p><a href="https://ing.ro/imm/hub-antreprenorial/inbusiness-blog-antreprenori/business-abc/Curajul-in-business">Curajul în business începe cu siguranța psihologică</a> (martie 2026), despre nevoia de siguranță psihologică într-o companie antreprenorială și felul în care totul începe cu liderul.</p>
+<p><a href="https://ing.ro/imm/hub-antreprenorial/inbusiness-blog-antreprenori/business-abc/Succesul-incepe">Succesul începe și cu starea de bine a angajaților</a> (februarie 2026), despre starea de bine în echipele mici și ce poate face un antreprenor fără beneficii costisitoare.</p>
+<p><a href="https://www.forbes.ro/siguranta-psihologica-fundatie-pentru-performanta-469644">Siguranța psihologică – fundație pentru performanță</a> (13 octombrie 2025, interviu), despre cum susține siguranța psihologică performanța echipelor și cum o pot construi liderii.</p>
+<p><a href="https://trendconsult.eu/fantomele-nou-angajate/">Fantomele nou angajate</a> (24 septembrie 2024), despre cât durează până când un coleg nou se simte inclus și are curaj să pună întrebări.</p>
+<p><a href="https://trendconsult.eu/despre-prea-multa-siguranta-psihologica-la-locul-de-munca/">Despre prea multă siguranță psihologică la locul de muncă</a> (1 februarie 2024), despre o cercetare care pune la îndoială beneficiile siguranței psihologice și reacția pe care mi-a stârnit-o.</p>
+<p><a href="https://trendconsult.eu/blog/5-semne-simple-ce-indica-lipsa-sigurantei-psihologice-in-echipa-anca-florea-partener-trend/">5 semne simple ce indică lipsa siguranței psihologice în echipă</a> (18 decembrie 2023), despre semnele mici pe care oricine le poate observa în ședințe.</p>
+<p><a href="https://trendconsult.eu/nevoia-de-siguranta-psihologica-in-organizatii/">Chiar avem nevoie de siguranță psihologică în organizații?</a> (7 martie 2023), despre cum arată un mediu de lucru în care poți întreba și greși fără teamă.</p>
+</div></section>
+<section id="contact"><div class="wrap text"><h2>Contact</h2>
+<p>Mă bucur că ai ajuns aici. În perioada aceasta nu pot începe procese noi de lungă durată, le ofer timpul și atenția mea celor cu care lucrez deja.</p>
+<p>Dacă vrei să aștepți un loc, scrie-mi la <a href="mailto:contact@ancaflorea.ro">contact@ancaflorea.ro</a> și te anunț imediat ce pot începe un proces nou. Adresa ta o voi folosi doar în acest scop, fără newslettere sau alte mesaje.</p>
+<p>Dacă ai nevoie de sprijin acum, te încurajez să cauți un alt terapeut disponibil. Dacă ești în pericol sau te gândești să-ți faci rău, sună te rog la 112.</p>
+<img class="photo" src="anca-contact.jpg" width="787" height="1400" alt="Anca Florea">
+</div></section>
 </main>
-<style>footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--soft);font-size:.95rem}</style>
-<footer><div class="wrap">Anca Florea, cabinet de psihoterapie, București</div></footer>
+<footer><div class="wrap">Anca Florea, București</div></footer>
 </body>
 </html>
